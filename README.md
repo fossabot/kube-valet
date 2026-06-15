@@ -1,4 +1,6 @@
 # Kube-Valet: Your Cluster Parking Assistant
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdomoinc%2Fkube-valet.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdomoinc%2Fkube-valet?ref=badge_shield)
+
 
 Kube-valet is a [custom controller](https://kubernetes.io/docs/concepts/api-extension/custom-resources/#custom-controllers) for Kubernetes. It allows cluster administrators or users to:
 
@@ -244,3 +246,7 @@ Kube-valet follows the [CNCF Code of Conduct](https://github.com/cncf/foundation
 Copyright (c) 2018 Domo, Inc.
 
 Kube-valet was originally created by Carson Anderson ([@carsonoid](https://github.com/carsonoid)) with additional help from Jordan Davidson ([@from-nibly](https://github.com/from-nibly))
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdomoinc%2Fkube-valet.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdomoinc%2Fkube-valet?ref=badge_large)
